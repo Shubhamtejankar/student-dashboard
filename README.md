@@ -6,7 +6,7 @@ This project demonstrates frontend development skills with a clean UI, interacti
 ---
 
 ## 🔗 Live Demo
-👉 https://your-username.github.io/student-dashboard/
+👉 (https://shubhamtejankar.github.io/student-dashboard/)
 
 ---
 
@@ -32,4 +32,5 @@ This project demonstrates frontend development skills with a clean UI, interacti
 ---
 
 ## 📁 Project Structure
+
 
