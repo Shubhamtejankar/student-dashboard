@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+
+  <!-- Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Chart JS -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2 class="logo">EduPro</h2>
+
+    <ul>
+      <li class="active" onclick="showSection('dashboard')">
+        <i class="fa-solid fa-house"></i> Dashboard
+      </li>
+      <li onclick="showSection('courses')">
+        <i class="fa-solid fa-book"></i> Courses
+      </li>
+      <li onclick="showSection('profile')">
+        <i class="fa-solid fa-user"></i> Profile
+      </li>
+    </ul>
+
+    <button class="toggle-btn" onclick="toggleTheme()">
+      🌙 Toggle Mode
+    </button>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="section active">
+      <h1>Dashboard Overview</h1>
+
+      <div class="cards">
+        <div class="card"><h3>Courses</h3><p>6</p></div>
+        <div class="card"><h3>Completed</h3><p>4</p></div>
+        <div class="card"><h3>Attendance</h3><p>92%</p></div>
+        <div class="card"><h3>Tasks</h3><p>3</p></div>
+      </div>
+
+      <div class="chart-box">
+        <h2>Performance Chart</h2>
+        <canvas id="performanceChart"></canvas>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="section">
+      <h1>My Courses</h1>
+      <ul class="course-list">
+        <li>HTML, CSS & JavaScript</li>
+        <li>Frontend Development</li>
+        <li>Git & GitHub</li>
+        <li>UI/UX Basics</li>
+      </ul>
+    </section>
+
+    <!-- PROFILE -->
+    <section id="profile" class="section">
+      <h1>Student Profile</h1>
+      <p><b>Name:</b> Student Name</p>
+      <p><b>Branch:</b> AI & Data Science</p>
+      <p><b>Email:</b> student@email.com</p>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
